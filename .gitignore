@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.nuxt/
+.output/
+dist/
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# IDE
+.vs/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Env
+.env
+.env.*
